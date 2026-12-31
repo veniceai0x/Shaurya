@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentinelfoundry"
+version = "0.1.0"
+description = "A local-first defensive security audit platform with evidence-backed findings"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "SentinelFoundry contributors"}]
+dependencies = []
+
+[project.scripts]
+sentinelfoundry = "sentinelfoundry.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sentinelfoundry*"]
